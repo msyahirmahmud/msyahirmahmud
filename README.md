@@ -83,13 +83,6 @@ const syahir = {
 
 Upgradeable smart contracts for fractional property ownership, where only verified (KYC) buyers can hold shares. **19 tests, 100% line coverage.** Built with Solidity, OpenZeppelin and Hardhat.
 
-| Category | Project Repository | Description | Tech Stack |
-|---|---|---|---|
-| **Backend** | [`ecommerce-rest-api`](https://github.com/msyahirmahmud/ecommerce-rest-api) | E-commerce API with JWT auth, filtering and cart | Node.js, Express |
-| **Backend** | [`url-shortener-analytics`](https://github.com/msyahirmahmud/url-shortener-analytics) | URL shortener with click analytics | Python, FastAPI |
-| **Backend** | [`cron-task-worker`](https://github.com/msyahirmahmud/cron-task-worker) | Background job worker with scheduling, retries and concurrency limits | Node.js |
-| **DevOps** | [`dockerized-microservice-starter`](https://github.com/msyahirmahmud/dockerized-microservice-starter) | Microservice template with multi-stage build, health check and CI | Docker, Node.js |
-
 **[See all repositories →](https://github.com/msyahirmahmud?tab=repositories)**
 
 ---
