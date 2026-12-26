@@ -83,6 +83,8 @@ const syahir = {
 
 Upgradeable smart contracts for fractional property ownership, where only verified (KYC) buyers can hold shares. **19 tests, 100% line coverage.** Built with Solidity, OpenZeppelin and Hardhat.
 
+**[🟢 Live on Sepolia testnet](https://sepolia.etherscan.io/address/0xCEF09765864Cc56467A9da21e627c972288119F2)** · [Verified source](https://repo.sourcify.dev/11155111/0xCEF09765864Cc56467A9da21e627c972288119F2)
+
 **[See all repositories →](https://github.com/msyahirmahmud?tab=repositories)**
 
 ---
