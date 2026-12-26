@@ -1,70 +1,25 @@
-# Hi there, I'm Syahir Mahmud 👋 🚀
+# Hi, I'm Syahir Mahmud 👋
 
-```javascript
-const syahir = {
-  code: ["JavaScript", "TypeScript", "Python", "Node.js", "SQL"],
-  technologies: {
-    frontend: ["React", "HTML5/CSS3", "TailwindCSS"],
-    backend: ["Express", "FastAPI", "WebSockets", "REST APIs"],
-    devops: ["Docker", "Git", "GitHub Actions", "CI/CD"]
-  },
-  architecture: ["Microservices", "Event-Driven Systems", "CLI Automation"],
-  challenge: "Building high-performance, developer-friendly applications."
-};
-```
+Senior Software Engineer in Johor Bahru, Malaysia. 8+ years building web, blockchain and AI products, from smart contracts to the screens people use.
 
----
+**[Portfolio and live demos](https://portfolio-msyahirmahmud.vercel.app)** · [LinkedIn](https://linkedin.com/in/muhamad-syahir-mahmud-942606168) · [Email](mailto:syahir136erezeki@gmail.com)
 
-## ⚡ Tech Stack & Tools
+## What I'm building
+- **Real-estate tokenization platform:** sole engineer. 8 smart contracts, backend, marketplace and admin dashboard, running on Ethereum Sepolia testnet (private code)
+- **[Peguam AI](https://peguamai.com):** a live multi-agent AI platform for legal reasoning (private code)
+- **Korean-learning app:** a Flutter app for my wife's students (private code)
 
-<p align="left">
-  <!-- Languages -->
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JS" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TS" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node" />
-  
-  <!-- Frameworks & Tools -->
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
+## Tech stack
+- **Blockchain:** Solidity, Hardhat, OpenZeppelin, UUPS proxies, ERC-1155/721/20, Viem, Wagmi
+- **Backend:** Node.js, Express, NestJS, Go, Python, FastAPI, MongoDB, Firestore
+- **Frontend and mobile:** TypeScript, React, Next.js, Tailwind CSS, Flutter
+- **Cloud and AI:** AWS (Bedrock, Textract, Rekognition), RAG, Qdrant, Docker, GitHub Actions
 
----
-
-## 📊 GitHub Profile Overview & Activity
-
-<p align="left">
-  <img src="https://img.shields.io/github/followers/msyahirmahmud?style=for-the-badge&logo=github&color=2563eb" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/msyahirmahmud?style=for-the-badge&logo=github&color=059669" alt="Stars" />
-  <img src="https://img.shields.io/badge/Repositories-15%20Projects-7c3aed?style=for-the-badge&logo=github" alt="Repositories" />
-</p>
-
----
-
-## 🚀 Featured Showcase Projects
-
-| Category | Project Repository | Description | Tech Stack |
-|---|---|---|---|
-| **Frontend** | [`dev-resume-builder`](https://github.com/msyahirmahmud/dev-resume-builder) | Interactive Dev Resume Generator with PDF Export | HTML5, CSS3, JS |
-| **Frontend** | [`kanban-flow`](https://github.com/msyahirmahmud/kanban-flow) | Drag & Drop Task Board with Priority Filters | Vanilla JS, Drag & Drop API |
-| **Frontend** | [`crypto-stock-dashboard`](https://github.com/msyahirmahmud/crypto-stock-dashboard) | Market Tracker with Canvas Charts & Price Alerts | HTML5 Canvas, JS |
-| **Extension** | [`dev-quick-notes-extension`](https://github.com/msyahirmahmud/dev-quick-notes-extension) | Chrome Extension for Code Snippets (Manifest V3) | Manifest V3, Web API |
-| **Backend** | [`ecommerce-rest-api`](https://github.com/msyahirmahmud/ecommerce-rest-api) | RESTful E-Commerce Microservice with JWT Auth | Node.js, Express, Jest |
-| **Backend** | [`realtime-notification-service`](https://github.com/msyahirmahmud/realtime-notification-service) | Real-Time WebSockets Event Notification Hub | Node.js, EventEmitter |
-| **Backend** | [`url-shortener-analytics`](https://github.com/msyahirmahmud/url-shortener-analytics) | URL Shortener & Click Analytics Service | Python, FastAPI, Pytest |
-| **Backend** | [`cron-task-worker`](https://github.com/msyahirmahmud/cron-task-worker) | Async Background Job Worker with Retry Logic | Node.js, Queue Worker |
-| **CLI Tool** | [`git-commit-craft-cli`](https://github.com/msyahirmahmud/git-commit-craft-cli) | Conventional Commits & Changelog Generator CLI | Node.js, CLI |
-| **CLI Tool** | [`file-dedupe-cleaner`](https://github.com/msyahirmahmud/file-dedupe-cleaner) | SHA-256 Duplicate File Finder & Storage Cleaner | Python, SHA-256 |
-| **CLI Tool** | [`md-slide-deck`](https://github.com/msyahirmahmud/md-slide-deck) | Markdown to HTML Presentation Slide Converter | Node.js, HTML5 |
-| **AI / Data** | [`text-insight-nlp`](https://github.com/msyahirmahmud/text-insight-nlp) | NLP Sentiment Analysis & Readability Engine | Python, NLP |
-| **AI / Data** | [`churn-predict-dashboard`](https://github.com/msyahirmahmud/churn-predict-dashboard) | Customer Churn Analytics & Risk Model Predictor | Python, ML Model |
-| **DevOps** | [`dockerized-microservice-starter`](https://github.com/msyahirmahmud/dockerized-microservice-starter) | Multi-Stage Alpine Docker Microservice Template | Docker, GitHub Actions |
-
----
-
-## 📬 Connect With Me
-
-- **GitHub**: [@msyahirmahmud](https://github.com/msyahirmahmud)
-- **Email**: [syahir136erezeki@gmail.com](mailto:syahir136erezeki@gmail.com)
+## Selected public code
+| Project | What it is | Stack |
+|---|---|---|
+| [fractional-property-nft](https://github.com/msyahirmahmud/fractional-property-nft) | Upgradeable, KYC-gated contracts for fractional property ownership. 19 tests, 100% line coverage | Solidity, Hardhat |
+| [ecommerce-rest-api](https://github.com/msyahirmahmud/ecommerce-rest-api) | E-commerce API with JWT auth and cart | Node.js, Express |
+| [url-shortener-analytics](https://github.com/msyahirmahmud/url-shortener-analytics) | URL shortener with click analytics | Python, FastAPI |
+| [cron-task-worker](https://github.com/msyahirmahmud/cron-task-worker) | Background job worker with retries and concurrency limits | Node.js |
+| [dockerized-microservice-starter](https://github.com/msyahirmahmud/dockerized-microservice-starter) | Microservice template with multi-stage Docker build and CI | Docker, Node.js |
